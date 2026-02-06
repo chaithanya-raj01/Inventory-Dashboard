@@ -6,6 +6,7 @@ Dashboard link: https://docs.google.com/spreadsheets/d/1fQUUPw8jH2L75mGGTTSvmOQP
 
 Dataset link:https://docs.google.com/spreadsheets/d/1_nbsb8MmsngIVbrsKJw7oo6ozjd21CMY/edit?usp=sharing&ouid=116423137696941123509&rtpof=true&sd=true
 
+
 ## 📁 Project Structure
 
 Inventory-Dashboard
