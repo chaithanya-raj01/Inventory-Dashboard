@@ -1,4 +1,4 @@
-# Inventory-Dashboard Excell
+# Inventory-Dashboard Excel
 
 ## 📊 Dashboard Features
 
